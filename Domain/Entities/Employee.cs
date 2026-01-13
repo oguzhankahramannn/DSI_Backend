@@ -9,4 +9,5 @@ public class Employee
     public string PhoneNumber { get; set; } = string.Empty;
     public int DepartmentId { get; set; }
     public bool HasValidEmail() => Email.Contains("@");
+    
 }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/oguzhankahraman/Desktop/dsi-telefon-rehberi-ddd/TelefonRehberi.csproj": {}
+    "/Users/oguzhankahraman/Desktop/DSI_Full/staj kopyalar/TelefonRehberiProjem kopyası 7/src/dsi-telefon-rehberi-ddd kopyası 2/TelefonRehberi.csproj": {}
   },
   "projects": {
-    "/Users/oguzhankahraman/Desktop/dsi-telefon-rehberi-ddd/TelefonRehberi.csproj": {
+    "/Users/oguzhankahraman/Desktop/DSI_Full/staj kopyalar/TelefonRehberiProjem kopyası 7/src/dsi-telefon-rehberi-ddd kopyası 2/TelefonRehberi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/oguzhankahraman/Desktop/dsi-telefon-rehberi-ddd/TelefonRehberi.csproj",
+        "projectUniqueName": "/Users/oguzhankahraman/Desktop/DSI_Full/staj kopyalar/TelefonRehberiProjem kopyası 7/src/dsi-telefon-rehberi-ddd kopyası 2/TelefonRehberi.csproj",
         "projectName": "TelefonRehberi",
-        "projectPath": "/Users/oguzhankahraman/Desktop/dsi-telefon-rehberi-ddd/TelefonRehberi.csproj",
+        "projectPath": "/Users/oguzhankahraman/Desktop/DSI_Full/staj kopyalar/TelefonRehberiProjem kopyası 7/src/dsi-telefon-rehberi-ddd kopyası 2/TelefonRehberi.csproj",
         "packagesPath": "/Users/oguzhankahraman/.nuget/packages/",
-        "outputPath": "/Users/oguzhankahraman/Desktop/dsi-telefon-rehberi-ddd/obj/",
+        "outputPath": "/Users/oguzhankahraman/Desktop/DSI_Full/staj kopyalar/TelefonRehberiProjem kopyası 7/src/dsi-telefon-rehberi-ddd kopyası 2/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/oguzhankahraman/.nuget/NuGet/NuGet.Config"
@@ -43,6 +43,18 @@
         "net6.0": {
           "targetAlias": "net6.0",
           "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[6.0.25, )"
+            },
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
               "version": "[6.0.0, )"
@@ -54,6 +66,12 @@
             "Pomelo.EntityFrameworkCore.MySql": {
               "target": "Package",
               "version": "[6.0.0, )"
+            },
+            "Roslynator.Analyzers": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[4.13.1, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
